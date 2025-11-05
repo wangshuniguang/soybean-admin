@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { useThemeStore } from '@/store/modules/theme';
-import { $t } from '@/locales';
+import {useThemeStore} from '@/store/modules/theme';
+import {$t} from '@/locales';
 import SettingItem from '../components/setting-item.vue';
 
 defineOptions({
@@ -14,6 +14,7 @@ function handleUpdateColor(color: string, key: App.Theme.ThemeColorKey) {
 }
 
 const swatches: string[] = [
+  '#ef4444',
   '#3b82f6',
   '#6366f1',
   '#8b5cf6',
@@ -21,7 +22,6 @@ const swatches: string[] = [
   '#0ea5e9',
   '#06b6d4',
   '#f43f5e',
-  '#ef4444',
   '#ec4899',
   '#d946ef',
   '#f97316',
@@ -39,12 +39,12 @@ const swatches: string[] = [
     <NTooltip placement="top-start">
       <template #trigger>
         <SettingItem key="recommend-color" :label="$t('theme.recommendColor')">
-          <NSwitch v-model:value="themeStore.recommendColor" />
+          <NSwitch v-model:value="themeStore.recommendColor"/>
         </SettingItem>
       </template>
       <p>
         <span class="pr-12px">{{ $t('theme.recommendColorDesc') }}</span>
-        <br />
+        <br/>
         <NButton
           text
           tag="a"

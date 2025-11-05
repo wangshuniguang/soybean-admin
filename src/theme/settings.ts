@@ -4,7 +4,8 @@ export const themeSettings: App.Theme.ThemeSetting = {
   grayscale: false,
   colourWeakness: false,
   recommendColor: false,
-  themeColor: '#646cff',
+  // themeColor: '#646cff',
+  themeColor: '#F43F5E',
   otherColor: {
     info: '#2080f0',
     success: '#52c41a',
